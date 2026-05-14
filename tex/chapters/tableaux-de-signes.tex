@@ -1,0 +1,140 @@
+\ChapBanner{10}{C10}{Tableaux de signes}
+\markboth{Chapitre 10 --- Tableaux de signes}{}
+\addcontentsline{toc}{section}{Chapitre 10 --- Tableaux de signes}
+
+\begin{Resume}{R\'esum\'e}{C10}{C10l}
+\begin{multicols}{2}
+\textbf{Signe de $ax+b$ ($a\ne0$) :}\\
+Racine : $x_0=-\dfrac{b}{a}$
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item $a>0$ : signe $-$ avant $x_0$, $+$ apr\`es
+  \item $a<0$ : signe $+$ avant $x_0$, $-$ apr\`es
+\end{itemize}
+\textbf{Produit :} $f\times g>0 \Leftrightarrow$ m\^eme signe\\
+\textbf{Quotient $f/g$ :} m\^eme r\`egle + exclure les z\'eros de $g$\\
+$\div$ par n\'egatif $\Rightarrow$ \textbf{inverser} $<$/$>$
+
+\columnbreak
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[C10,thick](0,0)rectangle(5.5,3.6);
+  \draw[C10,thick](0,2.8)--(5.5,2.8);
+  \draw[C10,thick](0,1.8)--(5.5,1.8);
+  \draw[C10,thick](0,0.9)--(5.5,0.9);
+  \draw[C10,thick](1.1,0)--(1.1,3.6);
+  \draw[C10,thick](3.0,0)--(3.0,3.6);
+  \node[font=\small\bfseries,C10]at(0.55,3.15){$x$};
+  \node[font=\small]at(2.05,3.15){$-\infty$};
+  \node[font=\small\bfseries,C10]at(3.0,3.15){$x_0$};
+  \node[font=\small]at(4.25,3.15){$+\infty$};
+  \node[font=\small\bfseries]at(0.55,2.35){$ax+b$};
+  \node[font=\large,C10!60]at(2.05,2.28){$-$};
+  \node[font=\small\bfseries,C10]at(3.0,2.28){$0$};
+  \node[font=\large,C10]at(4.25,2.28){$+$};
+  \node[font=\small\bfseries]at(0.55,1.35){$cx+d$};
+  \node[font=\large,C10]at(2.05,1.28){$+$};
+  \node[font=\small,C10!60]at(3.0,1.28){$+$};
+  \node[font=\large,C10!60]at(4.25,1.28){$-$};
+  \node[font=\small\bfseries]at(0.55,0.45){Produit};
+  \node[font=\large,C10!60]at(2.05,0.42){$-$};
+  \node[font=\small\bfseries,C10]at(3.0,0.42){$0$};
+  \node[font=\large,C10!60]at(4.25,0.42){$-$};
+\end{tikzpicture}
+\end{center}
+\end{multicols}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{Signe d'une expression affine}{C10}
+Dresser le tableau de signes et r\'esoudre :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $3x-6>0$ \quad \textbf{b)} $-2x+8\le0$
+  \item $5x+10\ge0$ \quad \textbf{d)} $-4x-12<0$
+  \item $\frac{1}{2}x-3>0$ \quad \textbf{f)} $-\frac{3}{4}x+9\le0$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $\intf{2}{+\infty}$ \quad \textbf{b)} $\intfo{4}{+\infty}$ \quad \textbf{c)} $\intfo{-2}{+\infty}$ \quad \textbf{d)} $\intf{-3}{+\infty}$ \quad \textbf{e)} $\intf{6}{+\infty}$ \quad \textbf{f)} $\intfo{12}{+\infty}$
+\FinSol
+
+\Exo{Signe d'un produit}{C10}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $(x-3)(x+2)\ge0$ \quad \textbf{b)} $(2x-4)(-x+1)<0$ \quad \textbf{c)} $(x+5)(3x-6)\le0$ \quad \textbf{d)} $(-x+2)(x+4)>0$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\intf{-\infty}{-2}\cup\intfo{3}{+\infty}$ \quad \textbf{b)} $\intf{1}{2}$ \quad \textbf{c)} $\intff{-5}{2}$ \quad \textbf{d)} $\intf{-4}{2}$
+\FinSol
+
+\Exo{Signe d'un quotient}{C10}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\frac{x-2}{x+3}$ ($x\ne-3$) \quad \textbf{b)} $\frac{2x+6}{1-x}$ ($x\ne1$) \quad \textbf{c)} $\frac{(x-1)(x+4)}{2x-6}$ ($x\ne3$) \quad \textbf{d)} $\frac{-3x+9}{x^2+1}$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $+$ sur $\intf{-\infty}{-3}\cup\intf{2}{+\infty}$ \quad \textbf{b)} $+$ sur $\intf{-3}{1}$ \quad \textbf{c)} $+$ sur $\intf{-4}{1}\cup\intf{3}{+\infty}$ \quad \textbf{d)} $+$ sur $\intf{-\infty}{3}$
+\FinSol
+
+\Exo{In\'equations}{C10}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $(x-1)(x-4)<0$ \quad \textbf{b)} $(2x+2)(3x-6)>0$ \quad \textbf{c)} $(x+3)^2\ge0$ \quad \textbf{d)} $(x-2)(x+1)(x-5)<0$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\intf{1}{4}$ \quad \textbf{b)} $\intf{-\infty}{-1}\cup\intf{2}{+\infty}$ \quad \textbf{c)} Toujours vrai \quad \textbf{d)} $\intf{-\infty}{-1}\cup\intf{2}{5}$
+\FinSol
+
+\Exo{In\'equations mix\'ees}{C10}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $x^2-4>0$ \quad \textbf{b)} $\frac{x+1}{x-2}\ge1$ \quad \textbf{c)} $(x-3)^2\le1$ \quad \textbf{d)} $2x^2-5x+2<0$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\intf{-\infty}{-2}\cup\intf{2}{+\infty}$ \quad \textbf{b)} $\intf{2}{+\infty}$ \quad \textbf{c)} $\intff{2}{4}$ \quad \textbf{d)} $\intf{\frac{1}{2}}{2}$
+\FinSol
+
+\Exo{Probl\`eme de signe}{C10}
+$B(x)=(x-100)(200-x)$ (b\'en\'efice).
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Pour quels prix b\'en\'eficiaire~? \quad \textbf{b)} Nul~? \quad \textbf{c)} Perte~?
+\end{enumerate}
+\FinExo
+\Sol
+$B>0$ sur $\intf{100}{200}$. Nul en $x=100$ ou $200$. Perte pour $x<100$ ou $x>200$.
+\FinSol
+
+\Exo{Tableau complet}{C10}
+$f(x)=\frac{(2x-4)(x+3)}{x-1}$ ($x\ne1$).
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Racines et valeur exclue. \quad \textbf{b)} Tableau de signes. \quad \textbf{c)} $f(x)>0$. \quad \textbf{d)} $f(x)\le0$.
+\end{enumerate}
+\FinExo
+\Sol
+Racines $x=2$ et $x=-3$, exclu $x=1$. $f>0$ sur $\intf{-3}{1}\cup\intf{2}{+\infty}$. $f\le0$ sur $\intof{-\infty}{-3}\cup\intf{1}{2}$.
+\FinSol
+
+\Exo{Valeur absolue et signes}{C10}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $|2x-4|<6$ \quad \textbf{b)} $|x+3|\ge2$ \quad \textbf{c)} $|3x-1|=|x+5|$ \quad \textbf{d)} $|x-2|\le|x+1|$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\intf{-1}{5}$ \quad \textbf{b)} $\intof{-\infty}{-5}\cup\intfo{-1}{+\infty}$ \quad \textbf{c)} $x=3$ ou $x=-1$ \quad \textbf{d)} $\intfo{\frac{1}{2}}{+\infty}$
+\FinSol
+
+\Exo{Fonctions et signes}{C10}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $x^2-9>0$ \quad \textbf{b)} $\sqrt{x}<3$ \quad \textbf{c)} $\frac{1}{x}>2$ ($x>0$) \quad \textbf{d)} $x^2\le4x$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\intf{-\infty}{-3}\cup\intf{3}{+\infty}$ \quad \textbf{b)} $\intfo{0}{9}$ \quad \textbf{c)} $\intf{0}{\frac{1}{2}}$ \quad \textbf{d)} $\intff{0}{4}$
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 11 — GEOMETRIE PLANE : THALES ET PYTHAGORE                    ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

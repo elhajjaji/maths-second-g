@@ -1,0 +1,210 @@
+\ChapBanner{5}{C5}{Fonctions de r\'ef\'erence}
+\markboth{Chapitre 5 --- Fonctions de reference}{}
+\addcontentsline{toc}{section}{Chapitre 5 --- Fonctions de reference}
+
+\begin{Resume}{R\'esum\'e}{C5}{C5l}
+\begin{multicols}{2}
+\small
+\textbf{Fonction carr\'e} $f(x)=x^2$\\
+$D=\mathbb{R}$ \; ; \; Paire \; ; \; Min en $0$\\
+$\searrow$ sur $\intf{-\infty}{0}$ \; ; \; $\nearrow$ sur $\intfo{0}{+\infty}$
+
+\medskip
+\textbf{Fonction inverse} $g(x)=\frac{1}{x}$\\
+$D=\mathbb{R}^*$ \; ; \; Impaire\\
+$\searrow$ sur $\intf{-\infty}{0}$ et $\intf{0}{+\infty}$
+
+\medskip
+\textbf{Fonction racine} $h(x)=\sqrt{x}$\\
+$D=\intfo{0}{+\infty}$ \; ; \; $\nearrow$ sur $D$
+
+\medskip
+\textbf{Transformations :}\\
+$f(x)+k$ : translation $\uparrow$/$\downarrow$\\
+$f(x-h)$ : translation $\rightarrow$/$\leftarrow$\\
+$-f(x)$ : sym\'etrie axe $x$\\
+$f(-x)$ : sym\'etrie axe $y$
+
+\columnbreak
+
+%% ── Les 3 fonctions de référence : 3 graphiques propres ──
+\begin{center}
+\begin{tikzpicture}
+
+\begin{axis}[
+  name=ax1,
+  width=5.5cm, height=4.5cm,
+  xmin=-2.6, xmax=2.6, ymin=-0.3, ymax=4.8,
+  axis lines=center,
+  axis line style={thin, -Latex, black!60},
+  xlabel={$x$}, ylabel={$y$},
+  xlabel style={right, font=\scriptsize},
+  ylabel style={above, font=\scriptsize},
+  tick label style={font=\scriptsize},
+  xtick={-2,-1,1,2}, ytick={1,2,3,4},
+  title={\small\bfseries\color{C5} $f(x)=x^2$ \quad ($D=\mathbb{R}$, paire)},
+  title style={at={(0.5,1.04)}, anchor=south},
+]
+  \addplot[C5, ultra thick, domain=-2.3:2.3, samples=100] {x^2};
+  \addplot[C5, mark=*, mark size=3pt] coordinates {(0,0)};
+  \node[C5, font=\scriptsize, anchor=north west]
+    at (axis cs:0.1, -0.05) {min$(0;0)$};
+  \draw[C5!50, <->, thick]
+    (axis cs:-1.5, 2.25) -- (axis cs:1.5, 2.25)
+    node[midway, above, font=\scriptsize, C5!70] {$f(-x)=f(x)$};
+  \addplot[C5!70, mark=o, mark size=2pt]
+    coordinates {(-1,1)(1,1)};
+\end{axis}
+
+\begin{axis}[
+  name=ax2,
+  at={(ax1.south west)}, anchor={north west}, yshift=-0.6cm,
+  width=5.5cm, height=4.5cm,
+  xmin=-2.8, xmax=2.8, ymin=-3.8, ymax=3.8,
+  axis lines=center,
+  axis line style={thin, -Latex, black!60},
+  xlabel={$x$}, ylabel={$y$},
+  xlabel style={right, font=\scriptsize},
+  ylabel style={above, font=\scriptsize},
+  tick label style={font=\scriptsize},
+  xtick={-2,-1,1,2}, ytick={-3,-2,-1,1,2,3},
+  title={\small\bfseries\color{C5!80}
+    $g(x)=\dfrac{1}{x}$ \quad ($D=\mathbb{R}^*$, impaire)},
+  title style={at={(0.5,1.04)}, anchor=south},
+]
+  \addplot[C5!80, ultra thick, domain=0.28:2.7, samples=80] {1/x};
+  \addplot[C5!80, ultra thick, domain=-2.7:-0.28, samples=80] {1/x};
+  \addplot[black!20, dashed] coordinates {(0,-3.8)(0,3.8)};
+  \node[C5!80, font=\scriptsize, anchor=west]
+    at (axis cs:1.2, 2.5) {$x>0$};
+  \node[C5!80, font=\scriptsize, anchor=east]
+    at (axis cs:-1.2,-2.5) {$x<0$};
+  \addplot[C5!80, mark=*, mark size=2.5pt]
+    coordinates {(1,1)(-1,-1)};
+  \node[C5!80, font=\scriptsize, anchor=south west]
+    at (axis cs:1.05,1.05) {$(1;1)$};
+  \node[C5!80, font=\scriptsize, anchor=north east]
+    at (axis cs:-1.05,-1.05) {$(-1;-1)$};
+\end{axis}
+
+\begin{axis}[
+  name=ax3,
+  at={(ax2.south west)}, anchor={north west}, yshift=-0.6cm,
+  width=5.5cm, height=4.5cm,
+  xmin=-0.4, xmax=4.8, ymin=-0.3, ymax=2.6,
+  axis lines=center,
+  axis line style={thin, -Latex, black!60},
+  xlabel={$x$}, ylabel={$y$},
+  xlabel style={right, font=\scriptsize},
+  ylabel style={above, font=\scriptsize},
+  tick label style={font=\scriptsize},
+  xtick={1,2,3,4}, ytick={1,2},
+  title={\small\bfseries\color{C5!60}
+    $h(x)=\sqrt{x}$ \quad ($D=[0;{+}\infty[$, croissante)},
+  title style={at={(0.5,1.04)}, anchor=south},
+]
+  \addplot[C5!60, ultra thick, domain=0:4.5, samples=100] {sqrt(x)};
+  \addplot[C5!60, mark=*, mark size=2.5pt]
+    coordinates {(0,0)(1,1)(4,2)};
+  \node[C5!60, font=\scriptsize, anchor=south west]
+    at (axis cs:0.05, 0.02) {$(0;0)$};
+  \node[C5!60, font=\scriptsize, anchor=south west]
+    at (axis cs:1.05, 1.02) {$(1;1)$};
+  \node[C5!60, font=\scriptsize, anchor=south west]
+    at (axis cs:4.05, 2.02) {$(4;2)$};
+\end{axis}
+
+\end{tikzpicture}
+\end{center}
+
+\end{multicols}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{Calculs avec les fonctions de r\'ef\'erence}{C5}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Calculer : $(-3)^2$, $(\frac{1}{2})^2$, $(-\sqrt{5})^2$, $\sqrt{16}$, $\sqrt{0{,}49}$, $\frac{1}{0{,}5}$.
+  \item Comparer $(-4)^2$ et $(-5)^2$ ; $\sqrt{5}$ et $\sqrt{3}$ ; $\frac{1}{3}$ et $\frac{1}{5}$.
+  \item R\'esoudre $x^2=9$ ; $x^2=\frac{1}{4}$ ; $\sqrt{x}=5$ ; $\frac{1}{x}=4$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $9;\frac{1}{4};5;4;0{,}7;2$. \quad \textbf{b)} $16<25$ ; $\sqrt{5}>\sqrt{3}$ ; $\frac{1}{3}>\frac{1}{5}$. \quad \textbf{c)} $\pm3;\pm\frac{1}{2};25;\frac{1}{4}$.
+\FinSol
+
+\Exo{\'Etude de $f(x)=x^2$}{C5}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Tableau de valeurs pour $x\in\{-3,\ldots,3\}$. \quad \textbf{b)} Sym\'etrie. \quad \textbf{c)} $x^2=5$ et $x^2<4$. \quad \textbf{d)} Comparer $f(-3)$ et $f(2{,}5)$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $9,4,1,0,1,4,9$. \quad \textbf{b)} Paire, sym. axe $y$. \quad \textbf{c)} $x=\pm\sqrt{5}$ ; $\intf{-2}{2}$. \quad \textbf{d)} $f(-3)=9>6{,}25=f(2{,}5)$.
+\FinSol
+
+\Exo{\'Etude de $g(x)=\frac{1}{x}$}{C5}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Domaine. \quad \textbf{b)} $g(x)=\frac{1}{3}$ et $g(x)>2$ (pour $x>0$). \quad \textbf{c)} Comparer $g(0{,}01)$ et $g(1000)$. \quad \textbf{d)} $g$ croissante sur $\mathbb{R}^*$~?
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\mathbb{R}^*$. \quad \textbf{b)} $x=3$ ; $x\in\intf{0}{\frac{1}{2}}$. \quad \textbf{c)} $g(0{,}01)=100\gg g(1000)=0{,}001$. \quad \textbf{d)} Non (d\'ecroissante sur chaque intervalle).
+\FinSol
+
+\Exo{\'Etude de $h(x)=\sqrt{x}$}{C5}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Domaine. \quad \textbf{b)} $\sqrt{x}=4$ et $\sqrt{x}<3$. \quad \textbf{c)} Comparer $h(2)$ et $h(3)$. \quad \textbf{d)} Image de $\intfo{0}{9}$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\intfo{0}{+\infty}$. \quad \textbf{b)} $x=16$ ; $\intfo{0}{9}$. \quad \textbf{c)} $h(2)<h(3)$ ($h$ croissante). \quad \textbf{d)} $\intfo{0}{3}$.
+\FinSol
+
+\Exo{Transformations de courbes}{C5}
+\`A partir de $f(x)=x^2$, d\'ecrire la transformation donnant :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $g(x)=x^2+3$
+  \item $h(x)=(x-2)^2$
+  \item $k(x)=-x^2$
+  \item $\ell(x)=2x^2$
+  \item $m(x)=(x+1)^2-2$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} Translation $\uparrow 3$. \quad \textbf{b)} Translation $\rightarrow 2$. \quad \textbf{c)} Sym. axe $x$. \quad \textbf{d)} Dilatation verticale $\times2$. \quad \textbf{e)} Translation $\leftarrow1$ et $\downarrow2$, sommet $(-1;-2)$.
+\FinSol
+
+\Exo{Comparaisons}{C5}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Pour $x>1$ : comparer $x$, $x^2$, $\sqrt{x}$. \quad \textbf{b)} Pour $0<x<1$. \quad \textbf{c)} $x^2=\sqrt{x}$ sur $\intfo{0}{+\infty}$. \quad \textbf{d)} $x^2<\frac{1}{x}$ sur $\intf{0}{+\infty}$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\sqrt{x}<x<x^2$. \quad \textbf{b)} $x^2<x<\sqrt{x}$. \quad \textbf{c)} $x=0$ ou $x=1$. \quad \textbf{d)} $x<1$ : $\intf{0}{1}$.
+\FinSol
+
+\Exo{Application : physique}{C5}
+$E_c=\frac{1}{2}mv^2$ avec $m=2$\,kg.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $E_c(v)$. \quad \textbf{b)} $E_c(10)$ et $E_c(20)$. \quad \textbf{c)} Si $E_c$ double, $v$ multipli\'ee par quel facteur~?
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $v^2$. \quad \textbf{b)} $100$\,J ; $400$\,J. \quad \textbf{c)} $\sqrt{2}$.
+\FinSol
+
+\Exo{Application : d\'ebit}{C5}
+$V(t)=\frac{100}{t}$ litres.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $V(1),V(5),V(10),V(25)$. \quad \textbf{b)} Quand $V=20$\,L~? \quad \textbf{c)} Croissante ou d\'ecroissante~?
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $100,20,10,4$. \quad \textbf{b)} $t=5$\,min. \quad \textbf{c)} D\'ecroissante.
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 6 — STATISTIQUES DESCRIPTIVES                                 ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

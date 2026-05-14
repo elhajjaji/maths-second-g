@@ -1,0 +1,235 @@
+\ChapBanner{4}{C4}{Fonctions affines et lin\'eaires}
+\markboth{Chapitre 4 --- Fonctions affines}{}
+\addcontentsline{toc}{section}{Chapitre 4 --- Fonctions affines et lineaires}
+
+\begin{Resume}{R\'esum\'e}{C4}{C4l}
+\begin{multicols}{2}
+\textbf{Fonction affine :} $f(x)=ax+b$
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item $a$ : coefficient directeur
+  \item $b$ : ordonn\'ee \`a l'origine
+  \item $a>0$ : croissante \; ; \; $a<0$ : d\'ecroissante
+\end{itemize}
+\textbf{Lin\'eaire :} $f(x)=ax$ (passe par $O$)\\[4pt]
+$a=\dfrac{y_2-y_1}{x_2-x_1}$ \quad Racine : $x_0=-\dfrac{b}{a}$\\[4pt]
+\textbf{Parall\`eles :} m\^eme $a$\\
+\textbf{Perpendiculaires :} $a\cdot a'=-1$
+
+\columnbreak
+
+\begin{center}
+\begin{tikzpicture}[scale=0.78]
+\begin{axis}[
+  width=5.8cm,height=5cm,
+  xmin=-3,xmax=4,ymin=-4,ymax=5,
+  axis lines=center,
+  xlabel={\small$x$},ylabel={\small$y$},
+  xlabel style={right},ylabel style={above},
+  tick label style={font=\tiny},
+  xtick={-2,-1,0,1,2,3},ytick={-3,-2,-1,0,1,2,3,4},
+  grid style={C4!15},
+]
+  \addplot[C4,very thick,domain=-3:3.8,samples=2]{1.5*x+1}
+    node[right,font=\tiny]{$a>0$};
+  \addplot[C4!60,thick,domain=-3:3.8,samples=2]{-x+2}
+    node[right,font=\tiny]{$a<0$};
+  \addplot[C4!40,thick,dashed,domain=-3:3.8,samples=2]{-2}
+    node[right,font=\tiny]{$a=0$};
+  \addplot[C4,mark=*,mark size=2pt] coordinates {(-2/3,0)};
+  \node[C4,font=\tiny,above right]at(axis cs:-2/3,0){$x_0$};
+  \addplot[C4,mark=*,mark size=2pt] coordinates {(0,1)};
+  \node[C4,font=\tiny,right]at(axis cs:0.05,1){$(0;b)$};
+\end{axis}
+\end{tikzpicture}
+
+{\small\textit{Droites affines selon le signe de $a$}}
+\end{center}
+\end{multicols}
+
+\medskip
+\textbf{Coefficient directeur entre deux points :}
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+\begin{axis}[
+  width=7cm,height=3.5cm,
+  xmin=0,xmax=5,ymin=0,ymax=5,
+  axis lines=center,
+  tick label style={font=\tiny},
+  xtick={0,1,2,3,4,5},ytick={0,1,2,3,4,5},
+  grid style={C4!12},
+]
+  \addplot[C4,thick,domain=0:5,samples=2]{0.8*x+0.5};
+  \addplot[C4,mark=*,mark size=2.5pt] coordinates {(1,1.3)(4,3.7)};
+  \node[C4,font=\tiny,above left]at(axis cs:1,1.3){$A(x_1;y_1)$};
+  \node[C4,font=\tiny,above left]at(axis cs:4,3.7){$B(x_2;y_2)$};
+  \addplot[C4!50,dashed] coordinates {(1,1.3)(4,1.3)(4,3.7)};
+  \node[font=\tiny,C4!80]at(axis cs:2.5,1.0){$\Delta x=x_2-x_1$};
+  \node[font=\tiny,C4!80,rotate=90]at(axis cs:4.35,2.5){$\Delta y$};
+  \node[font=\tiny\bfseries,C4]at(axis cs:2.5,3.2){$a=\frac{\Delta y}{\Delta x}$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{Identifier et caract\'eriser}{C4}
+Affine, lin\'eaire ou aucune~? Si affine, donner $a$, $b$ et le sens de variation.
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $f(x)=3x-7$
+  \item $g(x)=-\frac{1}{2}x$
+  \item $h(x)=4$
+  \item $k(x)=x^2+2$
+  \item $\ell(x)=\frac{2x+6}{2}$
+  \item $m(x)=-\frac{3}{4}x+\frac{1}{2}$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} Affine, $a=3,b=-7$, croissante. \quad \textbf{b)} Lin\'eaire, $a=-\frac{1}{2}$, d\'ecroissante. \quad \textbf{c)} Affine, $a=0$, $b=4$. \quad \textbf{d)} Aucune (degr\'e 2). \quad \textbf{e)} $\ell(x)=x+3$ : affine, $a=1,b=3$. \quad \textbf{f)} Affine, $a=-\frac{3}{4}$, d\'ecroissante.
+\FinSol
+
+\Exo{D\'eterminer une fonction affine}{C4}
+D\'eterminer $f(x)=ax+b$ :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Passant par $A(0,3)$ et $B(2,7)$.
+  \item Passant par $C(-1,5)$ et $D(3,-3)$.
+  \item $a=-2$ et passe par $E(1,4)$.
+  \item Parall\`ele \`a $y=3x-1$ et passe par $F(2,4)$.
+  \item Passe par l'origine et $G(-3,6)$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $2x+3$. \quad \textbf{b)} $-2x+3$. \quad \textbf{c)} $-2x+6$. \quad \textbf{d)} $3x-2$. \quad \textbf{e)} $-2x$.
+\FinSol
+
+\Exo{Intersection et signe}{C4}
+$f(x)=2x+1$ et $g(x)=-x+7$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Point d'intersection. \quad \textbf{b)} $f(x)>g(x)$. \quad \textbf{c)} Droite passant par l'intersection et l'origine.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $(2;5)$. \quad \textbf{b)} $\intf{2}{+\infty}$. \quad \textbf{c)} $y=\frac{5}{2}x$.
+\FinSol
+
+\Exo{Probl\`eme : tarifs}{C4}
+Offre A : $3$\,\texteuro{}$+0{,}5$\,\texteuro{}/film. Offre B : $1$\,\texteuro{}$+1$\,\texteuro{}/film.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $C_A(n)$ et $C_B(n)$. \quad \textbf{b)} \'Egalit\'e pour $n=?$ \quad \textbf{c)} Avantageuse pour $8$ films~? Pour $3$ films~?
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $C_A=0{,}5n+3$, $C_B=n+1$. \quad \textbf{b)} $n=4$. \quad \textbf{c)} $n=8$ : A. $n=3$ : B.
+\FinSol
+
+\Exo{Signe d'une fonction affine}{C4}
+R\'esoudre :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $2x-6>0$
+  \item $-3x+9\ge0$
+  \item $(2x-4)(x+3)\le0$
+  \item $\frac{x-1}{2x+6}>0$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $\intf{3}{+\infty}$. \quad \textbf{b)} $\intof{-\infty}{3}$. \quad \textbf{c)} $\intff{-3}{2}$. \quad \textbf{d)} $\intf{-\infty}{-3}\cup\intf{1}{+\infty}$.
+\FinSol
+
+\Exo{Probl\`eme : thermom\`etre}{C4}
+$F=\frac{9}{5}C+32$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $F$ pour $C=0,100,-40$. \quad \textbf{b)} $C$ si $F=98{,}6$. \quad \textbf{c)} $C=F$~?
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $32,212,-40$. \quad \textbf{b)} $C=37$\textdegree{}C. \quad \textbf{c)} $C=-40$\textdegree{}.
+\FinSol
+
+\Exo{\'Equations de droites}{C4}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Droite passant par $A(1,2)$ et $B(4,8)$.
+  \item Perpendiculaire \`a $y=2x+1$ passant par $C(0,3)$.
+  \item $y=3x+1$ et $y=3x-2$ : parall\`eles ou s\'ecantes~?
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $y=2x$. \quad \textbf{b)} $y=-\frac{1}{2}x+3$. \quad \textbf{c)} Parall\`eles.
+\FinSol
+
+\Exo{Fonction lin\'eaire}{C4}
+$f$ lin\'eaire, $f(3)=15$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item D\'eterminer $f$. \quad \textbf{b)} $f(7)$ et $f(-2)$. \quad \textbf{c)} $f(x)=25$. \quad \textbf{d)} Montrer $f(a+b)=f(a)+f(b)$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $f(x)=5x$. \quad \textbf{b)} $35,-10$. \quad \textbf{c)} $x=5$. \quad \textbf{d)} $5(a+b)=5a+5b$. $\checkmark$
+\FinSol
+
+\Exo{Probl\`eme : abonnement}{C4}
+Un club propose deux abonnements : A~: $50$\,\texteuro{}/an + $2$\,\texteuro{}/s\'eance. B~: $20$\,\texteuro{}/an + $5$\,\texteuro{}/s\'eance.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Exprimer les co\^uts. \quad \textbf{b)} Pour combien de s\'eances les co\^uts sont \'egaux~? \quad \textbf{c)} Lequel choisir pour $15$ s\'eances~?
+\end{enumerate}
+\FinExo
+\Sol
+$C_A=2n+50$, $C_B=5n+20$. \'Egalit\'e : $n=10$. Pour $15$ s\'eances : $C_A=80$, $C_B=95$ $\Rightarrow$ A.
+\FinSol
+
+\Exo{Position relative de 3 droites}{C4}
+$\mathcal{D}_1:y=2x+1$, $\mathcal{D}_2:y=2x-3$, $\mathcal{D}_3:y=-\frac{1}{2}x+4$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\mathcal{D}_1$ et $\mathcal{D}_2$ parall\`eles~? \quad \textbf{b)} $\mathcal{D}_1\perp\mathcal{D}_3$~? \quad \textbf{c)} Intersection $\mathcal{D}_1\cap\mathcal{D}_3$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} Oui ($a=2$). \quad \textbf{b)} $2\times(-\frac{1}{2})=-1$ : oui. \quad \textbf{c)} $2x+1=-\frac{1}{2}x+4\Rightarrow x=\frac{6}{5}$, $y=\frac{17}{5}$.
+\FinSol
+
+\Exo{Probl\`eme : pente d'un terrain}{C4}
+Une route monte de $2$\,m pour chaque $25$\,m \`a l'horizontale.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Quelle est la pente (en \%)~? \quad \textbf{b)} D\'enivell\'e pour $1$\,km horizontal~? \quad \textbf{c)} \'Equation de la route si elle passe par $(0,100)$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $a=\frac{2}{25}=8\%$. \quad \textbf{b)} $1000\times0{,}08=80$\,m. \quad \textbf{c)} $y=0{,}08x+100$.
+\FinSol
+
+\Exo{Encadrement et interpolation}{C4}
+$f$ affine avec $f(2)=5$ et $f(6)=13$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item D\'eterminer $f$. \quad \textbf{b)} Estimer $f(4)$ et $f(10)$. \quad \textbf{c)} Pour quel $x$ a-t-on $f(x)=20$~?
+\end{enumerate}
+\FinExo
+\Sol
+$a=\frac{13-5}{6-2}=2$, $b=1$. $f(x)=2x+1$. $f(4)=9$, $f(10)=21$. $f(x)=20\Rightarrow x=9{,}5$.
+\FinSol
+
+\Exo{Fonction affine et valeur absolue}{C4}
+Soit $f(x)=|2x-4|$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item \'Ecrire $f$ sans valeur absolue (distinguer deux cas). \quad \textbf{b)} Tableau de variations. \quad \textbf{c)} $f(x)=6$ et $f(x)<2$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $f(x)=2x-4$ si $x\ge2$, $f(x)=-(2x-4)=-2x+4$ si $x<2$. \quad \textbf{b)} D\'ecroissante sur $\intf{-\infty}{2}$, croissante sur $\intfo{2}{+\infty}$. \quad \textbf{c)} $x=5$ ou $x=-1$ ; $\intf{1}{3}$.
+\FinSol
+
+\Exo{Synth\`ese fonctions affines}{C4}
+$f(x)=3x-6$ et $g(x)=-x+10$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Intersection. \quad \textbf{b)} $f(x)>0$. \quad \textbf{c)} $g(x)\le0$. \quad \textbf{d)} $f(x)>g(x)$. \quad \textbf{e)} Aire du triangle form\'e par les deux droites et l'axe des $x$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $3x-6=-x+10\Rightarrow x=4$, $y=6$. \quad \textbf{b)} $\intf{2}{+\infty}$. \quad \textbf{c)} $\intfo{10}{+\infty}$. \quad \textbf{d)} $\intf{4}{+\infty}$. \quad \textbf{e)} Zeroes : $f$ en $x=2$, $g$ en $x=10$, intersection en $(4,6)$. Base$=10-2=8$, hauteur$=6$. Aire$=\frac{8\times6}{2}=24$.
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 5 — FONCTIONS DE REFERENCE                                    ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

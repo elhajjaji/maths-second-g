@@ -1,0 +1,175 @@
+\ChapBanner{7}{C7}{Probabilit\'es}
+\markboth{Chapitre 7 --- Probabilites}{}
+\addcontentsline{toc}{section}{Chapitre 7 --- Probabilites}
+
+\begin{Resume}{R\'esum\'e}{C7}{C7l}
+\begin{multicols}{2}
+\textbf{Vocabulaire :}\\
+$\Omega$ : univers \; ; \; $A$ : \'ev\'enement \; ; \; $\barre{A}$ : contraire
+
+\textbf{Propri\'et\'es :}
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item $0\le P(A)\le1$ \; ; \; $P(\Omega)=1$ \; ; \; $P(\emptyset)=0$
+  \item $P(\barre{A})=1-P(A)$
+  \item $P(A\cup B)=P(A)+P(B)-P(A\cap B)$
+\end{itemize}
+\textbf{\'Equiprobabilit\'e :} $P(A)=\dfrac{|A|}{|\Omega|}$\\[4pt]
+$P(A|B)=\dfrac{P(A\cap B)}{P(B)}$\\[3pt]
+Ind\'ep. : $P(A\cap B)=P(A)\cdot P(B)$\\[3pt]
+Totales : $P(A)=P(A\cap B)+P(A\cap\barre{B})$
+
+\columnbreak
+
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \draw[C7,thick,rounded corners=8pt,fill=C7!6](-2.4,-1.6)rectangle(2.8,1.7);
+  \node[C7,font=\small\bfseries]at(2.3,1.4){$\Omega$};
+  \draw[C7,thick,fill=C7!25,fill opacity=0.7](-0.7,0)circle(1.1);
+  \node[C7,font=\bfseries]at(-1.3,0){$A$};
+  \draw[C7!60,thick,fill=C7!15,fill opacity=0.7](0.7,0)circle(1.1);
+  \node[C7!70,font=\bfseries]at(1.3,0){$B$};
+  \node[font=\tiny\bfseries,C7]at(0,0){$A\cap B$};
+  \node[font=\tiny,C7!60]at(-1.9,1.2){$\barre{A}$};
+\end{tikzpicture}
+
+{\small\textit{Diagramme de Venn}}
+\end{center}
+
+\end{multicols}
+
+\medskip
+\textbf{Arbre de probabilit\'e (2 tirages sans remise, 3R et 2B) :}
+\begin{center}
+\begin{tikzpicture}[
+  grow=right,
+  level 1/.style={sibling distance=2.6cm, level distance=3.2cm},
+  level 2/.style={sibling distance=1.3cm, level distance=3.4cm},
+  every node/.style={font=\small},
+  edge from parent/.style={draw,C7!70,-Latex}]
+\node{}
+  child{node{\textcolor{C7}{$R$}}
+    child{node{$R$}
+      node[right=2pt,font=\tiny,C7]{$\frac{3}{5}\times\frac{2}{4}=\frac{3}{10}$}
+      edge from parent node[above,sloped,font=\tiny]{$\frac{2}{4}$}}
+    child{node{$B$}
+      node[right=2pt,font=\tiny,C7!60]{$\frac{3}{5}\times\frac{2}{4}=\frac{3}{10}$}
+      edge from parent node[below,sloped,font=\tiny]{$\frac{2}{4}$}}
+    edge from parent node[above,sloped,font=\tiny]{$\frac{3}{5}$}}
+  child{node{\textcolor{C7!60}{$B$}}
+    child{node{$R$}
+      node[right=2pt,font=\tiny,C7!60]{$\frac{2}{5}\times\frac{3}{4}=\frac{3}{10}$}
+      edge from parent node[above,sloped,font=\tiny]{$\frac{3}{4}$}}
+    child{node{$B$}
+      node[right=2pt,font=\tiny,C7!50]{$\frac{2}{5}\times\frac{1}{4}=\frac{1}{10}$}
+      edge from parent node[below,sloped,font=\tiny]{$\frac{1}{4}$}}
+    edge from parent node[below,sloped,font=\tiny]{$\frac{2}{5}$}};
+\end{tikzpicture}
+\end{center}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{Vocabulaire et univers}{C7}
+D\'e \`a 6 faces. $A=$pair, $B=$multiple de 3.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $P(A),P(B),P(A\cap B),P(A\cup B)$. \quad \textbf{b)} V\'erifier la formule d'union. \quad \textbf{c)} Ind\'ependants~?
+\end{enumerate}
+\FinExo
+\Sol
+$P(A)=\frac{1}{2},P(B)=\frac{1}{3},P(A\cap B)=\frac{1}{6},P(A\cup B)=\frac{2}{3}$. V\'erif $\checkmark$. Ind\'ependants ($\frac{1}{2}\times\frac{1}{3}=\frac{1}{6}$).
+\FinSol
+
+\Exo{\'Ev\'enement contraire}{C7}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $P(A)=0{,}3$, $P(\barre{A})$~? \quad \textbf{b)} 32 cartes, $P(\text{non as})$~? \quad \textbf{c)} $P(\barre{B})=0{,}72$, $P(B)$~?
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $0{,}7$. \quad \textbf{b)} $\frac{7}{8}$. \quad \textbf{c)} $0{,}28$.
+\FinSol
+
+\Exo{Tirage de cartes}{C7}
+Jeu de 32 cartes.
+$P(\text{roi})$, $P(\text{c\oe{}ur})$, $P(\text{roi de c\oe{}ur})$, $P(\text{roi OU c\oe{}ur})$, $P(\text{figure})$, $P(\text{ni as ni 7})$.
+\FinExo
+\Sol
+$\frac{1}{8};\frac{1}{4};\frac{1}{32};\frac{11}{32};\frac{3}{8};\frac{3}{4}$.
+\FinSol
+
+\Exo{Tableau \`a double entr\'ee}{C7}
+\begin{center}\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|l|c|c|c|}
+\hline \rowcolor{C7l} & Football & Tennis & Total\\\hline
+Gar\c{c}ons & 10 & 5 & 15\\\hline Filles & 4 & 11 & 15\\\hline \rowcolor{C7l} Total & 14 & 16 & 30\\\hline
+\end{tabular}
+\end{center}
+$P(\text{football})$, $P(\text{gar\c{c}on et football})$, $P(\text{football}|\text{gar\c{c}on})$, $P(\text{tennis}|\text{fille})$, ind\'ependance~?
+\FinExo
+\Sol
+$\frac{7}{15};\frac{1}{3};\frac{2}{3};\frac{11}{15}$. Pas ind\'ependants.
+\FinSol
+
+\Exo{Arbre sans remise}{C7}
+Sac : 3R et 5B. On tire 2 billes sans remise.
+$P(RR)$, $P(\text{m\^eme couleur})$, $P(\text{au moins une rouge})$, $P(\text{exactement une rouge})$.
+\FinExo
+\Sol
+$P(RR)=\frac{3}{28}$, $P(\text{m\^eme})=\frac{13}{28}$, $P(\ge1R)=\frac{9}{14}$, $P(\text{exactement}1R)=\frac{15}{28}$.
+\FinSol
+
+\Exo{Probabilit\'e conditionnelle}{C7}
+$P(A)=0{,}4$, $P(B)=0{,}5$, $P(A\cap B)=0{,}2$.
+$P(A|B)$, $P(B|A)$, $A$ et $B$ ind\'ependants~?
+\FinExo
+\Sol
+$P(A|B)=0{,}4$, $P(B|A)=0{,}5$. $P(A)\times P(B)=0{,}2=P(A\cap B)$ : \textbf{ind\'ependants}.
+\FinSol
+
+\Exo{Probabilit\'e totale}{C7}
+Machine A ($60\%$) : $2\%$ d\'efectueux. Machine B ($40\%$) : $5\%$ d\'efectueux.
+$P(\text{d\'efectueux})$ et $P(A|\text{d\'efectueux})$.
+\FinExo
+\Sol
+$P(D)=0{,}032$. $P(A|D)=\frac{0{,}012}{0{,}032}=\frac{3}{8}$.
+\FinSol
+
+\Exo{Somme de deux d\'es}{C7}
+Deux d\'es, somme $S$.
+$P(S=7)$, $P(S=12)$, $P(S\le3)$, $P(S\text{ pair})$, $P(S>9)$, $P(S=7|d_1=3)$.
+\FinExo
+\Sol
+$\frac{1}{6};\frac{1}{36};\frac{1}{12};\frac{1}{2};\frac{1}{6};\frac{1}{6}$.
+\FinSol
+
+\Exo{Test m\'edical}{C7}
+$P(M)=0{,}01$. Si malade : $P(T^+)=0{,}95$. Si sain : $P(T^+)=0{,}03$.
+$P(T^+)$ et $P(M|T^+)$.
+\FinExo
+\Sol
+$P(T^+)=0{,}0392$. $P(M|T^+)\approx24\%$. R\'esultat surprenant : maladie rare $\Rightarrow$ beaucoup de faux positifs.
+\FinSol
+
+\Exo{Pile ou face (3 lancers)}{C7}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $|\Omega|$~? \quad \textbf{b)} $P(3\text{ piles})$. \quad \textbf{c)} $P(\ge1\text{ pile})$. \quad \textbf{d)} $P(\text{exactement }2\text{ faces})$. \quad \textbf{e)} $P(\text{plus de piles que de faces})$.
+\end{enumerate}
+\FinExo
+\Sol
+$|\Omega|=8$. $\frac{1}{8};\frac{7}{8};\frac{3}{8};\frac{1}{2}$.
+\FinSol
+
+\Exo{Synth\`ese probabilit\'es}{C7}
+Urne : $20$ boules num\'erot\'ees.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $P(\text{pair})$, $P(\text{mult de }3)$, $P(\text{premier})$.
+  \item $P(\text{pair ET mult}3)$, $P(\text{pair OU mult}3)$.
+  \item Combien de tirages (sans remise) pour \^etre certain d'avoir un pair~?
+\end{enumerate}
+\FinExo
+\Sol
+$\frac{1}{2};\frac{3}{10};\frac{2}{5}$. $P(\text{pair ET mult}3)=\frac{3}{20}$, $P(\text{pair OU mult}3)=\frac{13}{20}$. Il faut $11$ tirages.
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 8 — VECTEURS                                                  ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

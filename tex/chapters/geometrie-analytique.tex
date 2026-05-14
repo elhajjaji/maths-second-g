@@ -1,0 +1,158 @@
+\ChapBanner{9}{C9}{G\'eom\'etrie analytique}
+\markboth{Chapitre 9 --- Geometrie analytique}{}
+\addcontentsline{toc}{section}{Chapitre 9 --- Geometrie analytique}
+
+\begin{Resume}{R\'esum\'e}{C9}{C9l}
+\begin{multicols}{2}
+\textbf{Droite :} $y=mx+p$ \quad Pente : $m=\dfrac{\Delta y}{\Delta x}$\\[4pt]
+\textbf{Parall\`eles :} m\^eme pente\\
+\textbf{Perpendiculaires :} $m\cdot m'=-1$\\[4pt]
+\textbf{Distance point-droite} ($ax+by+c=0$)~:
+\[d(P,\mathcal{D})=\frac{|ax_P+by_P+c|}{\sqrt{a^2+b^2}}\]
+\textbf{Milieu :} $I=\left(\dfrac{x_A+x_B}{2};\dfrac{y_A+y_B}{2}\right)$\\[4pt]
+\textbf{Distance :} $AB=\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}$
+
+\columnbreak
+
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\begin{axis}[
+  width=6cm,height=5.5cm,
+  xmin=-1,xmax=5,ymin=-2,ymax=5,
+  axis lines=center,
+  xlabel={\small$x$},ylabel={\small$y$},
+  xlabel style={right},ylabel style={above},
+  tick label style={font=\tiny},
+  xtick={0,1,2,3,4},ytick={-1,0,1,2,3,4},
+  grid style={C9!15},
+]
+  \addplot[C9,very thick,domain=-0.5:4.5,samples=2]{x+1}
+    node[right,font=\tiny]{$\mathcal{D}_1:y=x+1$};
+  \addplot[C9!60,thick,domain=-0.5:4.5,samples=2]{-x+3}
+    node[right,font=\tiny]{$\mathcal{D}_2:y=-x+3$};
+  \addplot[C9,mark=*,mark size=2.5pt] coordinates {(1,2)};
+  \node[C9,font=\tiny,above right]at(axis cs:1,2){$I(1\,;2)$};
+  %% P(3,1) hors des deux droites
+  %% Pied perp de P sur D1 = (1.5, 2.5)
+  \addplot[C9!50,dashed,thick] coordinates {(3,1)(1.5,2.5)};
+  \addplot[C9!40,mark=square*,mark size=2pt] coordinates {(1.5,2.5)};
+  \addplot[C9!60,mark=*,mark size=2.5pt] coordinates {(3,1)};
+  \node[C9!70,font=\tiny,right]at(axis cs:3,1){$P(3\,;1)$};
+  \node[C9!60,font=\tiny,above left]at(axis cs:2.2,1.9){$d$};
+\end{axis}
+\end{tikzpicture}
+
+{\small\textit{Droites, intersection, distance}}
+\end{center}
+\end{multicols}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{\'Equation de droite}{C9}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Par $A(0,3)$ et $B(2,7)$. \quad \textbf{b)} Par $C(-1,4)$ et $D(3,-2)$. \quad \textbf{c)} Parall\`ele \`a $y=2x-3$ par $E(1,5)$. \quad \textbf{d)} Perp. \`a $y=3x+1$ par $F(0,2)$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $y=2x+3$. \quad \textbf{b)} $y=-\frac{3}{2}x+\frac{5}{2}$. \quad \textbf{c)} $y=2x+3$. \quad \textbf{d)} $y=-\frac{1}{3}x+2$.
+\FinSol
+
+\Exo{Positions relatives}{C9}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $y=2x+1$ et $y=2x-3$. \quad \textbf{b)} $y=3x+2$ et $y=-\frac{1}{3}x+1$. \quad \textbf{c)} $y=x+4$ et $y=2x-1$. \quad \textbf{d)} $2x+4y=8$ et $x+2y=4$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} Parall\`eles. \quad \textbf{b)} Perpendiculaires, intersection $(-\frac{3}{10};\frac{11}{10})$. \quad \textbf{c)} S\'ecantes en $(5,9)$. \quad \textbf{d)} Confondues.
+\FinSol
+
+\Exo{Distance entre deux points}{C9}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $AB$ avec $A(3,-2)$ et $B(-1,4)$. \quad \textbf{b)} $CD$ avec $C(0,0)$ et $D(5,12)$. \quad \textbf{c)} Triangle \'equilat\'eral $A(0,0)$, $B(4,0)$, $C(2,2\sqrt{3})$.
+\end{enumerate}
+\FinExo
+\Sol
+$2\sqrt{13};13$. $AB=BC=CA=4$ : \'equilat\'eral $\checkmark$.
+\FinSol
+
+\Exo{Milieu et m\'ediatrice}{C9}
+$A(2,6)$, $B(8,-2)$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Milieu $I$. \quad \textbf{b)} \'Equation de la m\'ediatrice. \quad \textbf{c)} $C$ tel que $B$ soit le milieu de $[AC]$.
+\end{enumerate}
+\FinExo
+\Sol
+$I=(5,2)$. $y=\frac{3}{4}x-\frac{7}{4}$. $C=(14,-10)$.
+\FinSol
+
+\Exo{Distance point-droite}{C9}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $d(P(3,4), 3x-4y+5=0)$. \quad \textbf{b)} $d(O, 5x+12y-60=0)$. \quad \textbf{c)} Points de l'axe $y$ \`a distance $3$ de $4x-3y+6=0$.
+\end{enumerate}
+\FinExo
+\Sol
+$\frac{2}{5}$. $\frac{60}{13}$. $y=-3$ ou $y=7$.
+\FinSol
+
+\Exo{Probl\`eme : triangle}{C9}
+$A(0,0)$, $B(6,0)$, $C(3,4)$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item C\^ot\'es. \quad \textbf{b)} Aire. \quad \textbf{c)} Centre de gravit\'e.
+\end{enumerate}
+\FinExo
+\Sol
+$AB=6,AC=BC=5$ (isoc\`ele). Aire $=12$. $G=(3,\frac{4}{3})$.
+\FinSol
+
+\Exo{Droite et v\'erification}{C9}
+$y=2x$ passe par $A(1,2)$ et $B(4,8)$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $C(7,14)$ est-il dessus~? $D(2,5)$~? \quad \textbf{b)} Abscisse pour $y=0$. \quad \textbf{c)} Ordonn\'ee pour $x=10$.
+\end{enumerate}
+\FinExo
+\Sol
+$C$ oui ; $D$ non. $x=0$. $y=20$.
+\FinSol
+
+\Exo{Intersection et syst\`eme}{C9}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $3x+2y=12$ et $x-y=1$. \quad \textbf{b)} $y=x^2$ et $y=2x$. \quad \textbf{c)} Droite de pente $3$ par $(2,7)$ : o\`u coupe $y=0$~?
+\end{enumerate}
+\FinExo
+\Sol
+$(\frac{14}{5},\frac{9}{5})$. $(0,0)$ et $(2,4)$. Droite $y=3x+1$ : coupe $y=0$ en $x=-\frac{1}{3}$.
+\FinSol
+
+\Exo{Cercle}{C9}
+Cercle centre $\Omega(3,2)$, $r=5$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item \'Equation. \quad \textbf{b)} $A(6,6)$ sur le cercle~? \quad \textbf{c)} $y=x+1$ s\'ecante~? \quad \textbf{d)} Points de l'axe $x$ sur le cercle.
+\end{enumerate}
+\FinExo
+\Sol
+$(x-3)^2+(y-2)^2=25$. Oui $\checkmark$. $d(\Omega,\mathcal{D})=\sqrt{2}<5$ : s\'ecante. $x=3\pm\sqrt{21}$.
+\FinSol
+
+\Exo{Sym\'etries}{C9}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Sym. de $A(3,1)$ par rapport \`a $O$. \quad \textbf{b)} Sym. de $B(5,2)$ par l'axe $x$. \quad \textbf{c)} Sym. de $C(2,4)$ par $y=x$. \quad \textbf{d)} Sym. de $D(1,3)$ par $M(4,4)$.
+\end{enumerate}
+\FinExo
+\Sol
+$(-3,-1)$. $(5,-2)$. $(4,2)$. $(7,5)$.
+\FinSol
+
+\Exo{Synth\`ese g\'eom\'etrie analytique}{C9}
+Quadrilat\`ere $ABCD$ avec $A(0,0)$, $B(4,0)$, $C(5,3)$, $D(1,3)$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Calculer les longueurs des c\^ot\'es. \quad \textbf{b)} Calculer les longueurs des diagonales. \quad \textbf{c)} Quelle est la nature de $ABCD$~? \quad \textbf{d)} Calculer l'aire.
+\end{enumerate}
+\FinExo
+\Sol
+$AB=4$, $BC=\sqrt{10}$, $CD=4$, $DA=\sqrt{10}$. Diag : $AC=\sqrt{34}$, $BD=\sqrt{13}$. Parall\'elogramme ($AB\parallel CD$ et $AD\parallel BC$). Aire $=$ base $\times$ hauteur $=4\times3=12$.
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 10 — TABLEAUX DE SIGNES                                       ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

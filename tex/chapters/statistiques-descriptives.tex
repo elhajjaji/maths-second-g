@@ -1,0 +1,129 @@
+\ChapBanner{6}{C6}{Statistiques descriptives}
+\markboth{Chapitre 6 --- Statistiques descriptives}{}
+\addcontentsline{toc}{section}{Chapitre 6 --- Statistiques descriptives}
+
+\begin{Resume}{R\'esum\'e}{C6}{C6l}
+\begin{multicols}{2}
+\textbf{Position :}
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item Moyenne : $\bar{x}=\dfrac{\sum n_ix_i}{\sum n_i}$
+  \item M\'ediane $Me$ : partage en deux moiti\'es
+  \item Mode : valeur la plus fr\'equente
+  \item Quartiles : $Q_1$ (25\%), $Q_3$ (75\%)
+\end{itemize}
+\textbf{Dispersion :}
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item \'Etendue : $e=x_{max}-x_{min}$
+  \item $EIQ=Q_3-Q_1$
+  \item Variance : $V=\dfrac{\sum n_i(x_i-\bar{x})^2}{\sum n_i}$
+  \item \'Ecart-type : $\sigma=\sqrt{V}$
+\end{itemize}
+
+\columnbreak
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[-Latex,C6!70,thick](0,0)--(7.5,0);
+  \foreach \x/\lbl in{0.5/$x_{min}$,2/$Q_1$,3.5/$Me$,5.2/$Q_3$,6.8/$x_{max}$}{
+    \draw[C6!60](\x,-0.12)--(\x,0.12);
+    \node[below,font=\tiny,C6!80]at(\x,-0.15){\lbl};}
+  \draw[C6,thick,fill=C6!20](2,-0.45)rectangle(5.2,0.45);
+  \draw[C6,very thick](3.5,-0.45)--(3.5,0.45);
+  \draw[C6,thick](0.5,0)--(2,0);
+  \draw[C6,thick](5.2,0)--(6.8,0);
+  \draw[C6,thick](0.5,-0.2)--(0.5,0.2);
+  \draw[C6,thick](6.8,-0.2)--(6.8,0.2);
+  \node[above,font=\tiny\bfseries,C6]at(3.5,0.5){$Me$};
+  \draw[C6!60,<->](2,-0.75)--(5.2,-0.75);
+  \node[below,font=\tiny,C6!80]at(3.6,-0.78){$EIQ=Q_3-Q_1$};
+\end{tikzpicture}
+
+{\small\textit{Bo\^ite \`a moustaches}}
+\end{center}
+\end{multicols}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{Moyenne et m\'ediane}{C6}
+Notes : $8,12,15,9,11,14,7,13,10,11$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Moyenne. \quad \textbf{b)} M\'ediane. \quad \textbf{c)} Mode. \quad \textbf{d)} \'Etendue.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\bar{x}=11$. \quad \textbf{b)} S\'erie ordonn\'ee, $Me=11$. \quad \textbf{c)} $11$. \quad \textbf{d)} $15-7=8$.
+\FinSol
+
+\Exo{Tableau de fr\'equences}{C6}
+\begin{center}\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|c|c|}
+\hline Note $x_i$ & Effectif $n_i$ & Fr\'equence\\\hline
+4 & 3 & \\\hline 6 & 8 & \\\hline 8 & 12 & \\\hline 10 & 7 & \\\hline Total & & \\\hline
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Compl\'eter. \quad \textbf{b)} Moyenne. \quad \textbf{c)} M\'ediane. \quad \textbf{d)} Variance et \'ecart-type.
+\end{enumerate}
+\FinExo
+\Sol
+Total $=30$. $\bar{x}\approx7{,}53$. $Me=8$. $V\approx3{,}38$, $\sigma\approx1{,}84$.
+\FinSol
+
+\Exo{Quartiles et bo\^ite \`a moustaches}{C6}
+Tailles (cm) ordonn\'ees : $155,158,160,162,165,167,168,170,172,175,178,182$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $Q_1$, $Me$, $Q_3$. \quad \textbf{b)} $EIQ$. \quad \textbf{c)} Un \'el\`eve de $190$\,cm est-il aberrant (seuil $Q_3+1{,}5\times EIQ$)~?
+\end{enumerate}
+\FinExo
+\Sol
+$Q_1=161$, $Me=167{,}5$, $Q_3=173{,}5$. $EIQ=12{,}5$. Seuil $=192{,}25>190$ : pas aberrant.
+\FinSol
+
+\Exo{Comparaison de deux groupes}{C6}
+\'Equipe A : $12,18,15,20,10$. \'Equipe B : $14,14,16,15,16$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Moyennes. \quad \textbf{b)} \'Ecarts-types. \quad \textbf{c)} Quelle \'equipe plus r\'eguli\`ere~?
+\end{enumerate}
+\FinExo
+\Sol
+$\bar{A}=\bar{B}=15$. $\sigma_A\approx3{,}69$, $\sigma_B\approx0{,}89$. \'Equipe B bien plus r\'eguli\`ere.
+\FinSol
+
+\Exo{Donn\'ees group\'ees en classes}{C6}
+\begin{center}\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|c|}\hline
+Classe & Effectif\\\hline $[10;20[$ & 15\\\hline $[20;30[$ & 30\\\hline $[30;40[$ & 25\\\hline $[40;50[$ & 20\\\hline $[50;60[$ & 10\\\hline
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Moyenne (centres). \quad \textbf{b)} Fr\'equences cumul\'ees. \quad \textbf{c)} Estimer la m\'ediane.
+\end{enumerate}
+\FinExo
+\Sol
+$\bar{x}=33$\,ans. FC : $15\%,45\%,70\%,90\%,100\%$. $Me\approx31{,}7$\,ans.
+\FinSol
+
+\Exo{\'Ecart-type}{C6}
+Prix (en \texteuro{}) : $10,12,8,15,11,9,13,10$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Moyenne. \quad \textbf{b)} Variance. \quad \textbf{c)} \'Ecart-type. \quad \textbf{d)} Articles dans $[\bar{x}-\sigma;\bar{x}+\sigma]$.
+\end{enumerate}
+\FinExo
+\Sol
+$\bar{x}=11$. $V=4{,}5$. $\sigma\approx2{,}12$. Intervalle $[8{,}88;13{,}12]$ : $6$ articles sur $8$.
+\FinSol
+
+\Exo{Moyenne pond\'er\'ee}{C6}
+Notes : Maths $14$ (coeff $4$), Fran\c{c}ais $12$ (coeff $3$), Histoire $15$ (coeff $2$), Sport $18$ (coeff $1$).
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Moyenne pond\'er\'ee. \quad \textbf{b)} Si maths passe \`a $16$. \quad \textbf{c)} Note minimale en sport pour moyenne $\ge14$.
+\end{enumerate}
+\FinExo
+\Sol
+$\bar{x}=14$. Nouvelle moyenne $=14{,}8$. Note sport $\ge18$.
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 7 — PROBABILITES                                              ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

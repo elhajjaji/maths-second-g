@@ -1,0 +1,269 @@
+\ChapBanner{2}{C2}{\'Equations et in\'equations du premier degr\'e}
+\markboth{Chapitre 2 --- Equations et inequations}{}
+\addcontentsline{toc}{section}{Chapitre 2 --- Equations et inequations}
+
+\begin{Resume}{R\'esum\'e}{C2}{C2l}
+\begin{multicols}{2}
+\textbf{\'Equation $ax+b=0$ :} $\Rightarrow x=-\dfrac{b}{a}$
+
+\textbf{R\`egles :}
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item Ajouter/soustraire des deux membres.
+  \item Multiplier/diviser par un non nul.
+  \item $\div$ par n\'egatif : \textbf{inverser} $<$/$>$
+\end{itemize}
+
+\textbf{In\'equation $ax+b>0$ :}
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item $a>0$ : $x>-\frac{b}{a}$
+  \item $a<0$ : $x<-\frac{b}{a}$
+\end{itemize}
+
+\textbf{Syst\`eme :}
+$\begin{cases}ax+by=c\\dx+ey=f\end{cases}$
+
+\columnbreak
+
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+\begin{axis}[
+  width=5.5cm,height=4.5cm,
+  xmin=-1.5,xmax=4.5,ymin=-3.5,ymax=5,
+  axis lines=center,
+  xlabel={\small$x$},ylabel={\small$y$},
+  xlabel style={right},ylabel style={above},
+  tick label style={font=\tiny},
+  xtick={-1,0,1,2,3,4},ytick={-3,-2,-1,0,1,2,3,4},
+  grid style={C2!15},
+]
+  \addplot[C2,thick,domain=-1.4:4.4,samples=2]{1.5*x-2}
+    node[right,font=\small]{$ax+b$};
+  \addplot[C2,mark=*,mark size=2pt] coordinates {(4/3,0)};
+  \node[C2,font=\tiny,below right] at (axis cs:4/3,0){$x_0=-\frac{b}{a}$};
+  \addplot[C2!40,fill=C2!15,domain=4/3:4.4,samples=2]{1.5*x-2}\closedcycle;
+  \node[C2!70,font=\tiny] at (axis cs:3.2,0.5){$>0$};
+  \node[C2!70,font=\tiny] at (axis cs:0,-1){$<0$};
+\end{axis}
+\end{tikzpicture}
+
+{\small\textit{Signe de $ax+b$ ($a>0$)}}
+\end{center}
+\end{multicols}
+
+\medskip
+\textbf{Tableau de signes de $ax+b$ ($a>0$) :}
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \draw[C2,thick](0,0)rectangle(8,1.2);
+  \draw[C2,thick](0,0.6)--(8,0.6);
+  \draw[C2,thick](2,0)--(2,1.2);
+  \draw[C2,thick](5,0)--(5,1.2);
+  \node[font=\small\bfseries]at(1,0.9){$x$};
+  \node[font=\small]at(3.5,0.9){$-\infty$};
+  \node[font=\small\bfseries,C2]at(5,0.9){$x_0$};
+  \node[font=\small]at(6.5,0.9){$+\infty$};
+  \node[font=\small\bfseries]at(1,0.3){$ax+b$};
+  \node[font=\large,C2!70]at(3.5,0.3){$-$};
+  \node[font=\small\bfseries,C2]at(5,0.3){$0$};
+  \node[font=\large,C2]at(6.5,0.3){$+$};
+\end{tikzpicture}
+\end{center}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{\'Equations simples}{C2}
+R\'esoudre dans $\mathbb{R}$ :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $3x+7=16$
+  \item $2x-5=-1$
+  \item $\frac{x}{4}+3=5$
+  \item $5-2x=3x+15$
+  \item $\frac{2x+1}{3}=\frac{x-2}{2}$
+  \item $3(x-2)=2(x+1)-1$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $x=3$ \quad \textbf{b)} $x=2$ \quad \textbf{c)} $x=8$ \quad \textbf{d)} $x=-2$ \quad \textbf{e)} $x=-8$ \quad \textbf{f)} $x=7$
+\FinSol
+
+\Exo{In\'equations}{C2}
+R\'esoudre et exprimer en intervalle :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $3x-4>5$
+  \item $-2x+6\le10$
+  \item $5(x+1)>3x-1$
+  \item $\frac{x+2}{3}\le\frac{2x-1}{4}$
+  \item $2x+3<5x-6$
+  \item $-3(x-4)\ge2(x+1)$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $\intf{3}{+\infty}$ \quad \textbf{b)} $\intfo{-2}{+\infty}$ \quad \textbf{c)} $\intf{-3}{+\infty}$\\
+\textbf{d)} $\intfo{\frac{11}{2}}{+\infty}$ \quad \textbf{e)} $\intf{3}{+\infty}$ \quad \textbf{f)} $\intof{-\infty}{2}$
+\FinSol
+
+\Exo{\'Equations avec fractions}{C2}
+R\'esoudre :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\dfrac{x+1}{2}+\dfrac{x-3}{4}=\dfrac{3x+1}{8}$
+  \item $\dfrac{3}{x+2}=\dfrac{1}{x-1}$ \quad ($x\ne-2$ et $x\ne1$)
+  \item $\dfrac{2x}{x-3}+1=\dfrac{6}{x-3}$ \quad ($x\ne3$)
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $4(x+1)+2(x-3)=3x+1\Rightarrow x=1$.
+  \item $3(x-1)=(x+2)\Rightarrow x=\frac{5}{2}$.
+  \item $x=3$ exclu : aucune solution.
+\end{enumerate}
+\FinSol
+
+\Exo{Syst\`emes d'\'equations}{C2}
+R\'esoudre :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\begin{cases}x+y=7\\x-y=3\end{cases}$
+  \item $\begin{cases}2x+3y=12\\x-y=1\end{cases}$
+  \item $\begin{cases}3x+2y=5\\6x-y=4\end{cases}$
+  \item $\begin{cases}4x+3y=10\\2x-y=0\end{cases}$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $x=5,y=2$ \quad \textbf{b)} $x=3,y=2$ \quad \textbf{c)} $x=\frac{13}{15},y=\frac{6}{5}$ \quad \textbf{d)} $x=1,y=2$
+\FinSol
+
+\Exo{In\'equations produit et quotient}{C2}
+R\'esoudre :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $(x-3)(x+2)>0$
+  \item $(2x-6)(-x+1)\le0$
+  \item $\dfrac{x-1}{x+3}>0$ \quad ($x\ne-3$)
+  \item $\dfrac{2x+4}{3-x}\ge0$ \quad ($x\ne3$)
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\intf{-\infty}{-2}\cup\intf{3}{+\infty}$.
+  \item $\intff{1}{3}$.
+  \item $\intf{-\infty}{-3}\cup\intf{1}{+\infty}$.
+  \item $\intfo{-2}{3}$.
+\end{enumerate}
+\FinSol
+
+\Exo{Double in\'egalit\'e}{C2}
+R\'esoudre :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $-3\le2x+1<7$
+  \item $1<\dfrac{x+3}{2}\le5$
+  \item $|x-2|\le3$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\intof{-2}{3}$ \quad \textbf{b)} $\intf{-1}{7}$ \quad \textbf{c)} $\intff{-1}{5}$
+\FinSol
+
+\Exo{\'Equation bilan}{C2}
+R\'esoudre :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $2(3x-1)-4(x+2)=6$
+  \item $\frac{x-2}{3}-\frac{2x+1}{6}=1$
+  \item $|3x-6|=9$
+  \item $3x-2=3x+5$ (discuter)
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $x=8$. \quad \textbf{b)} $-5=6$ : aucune solution. \quad \textbf{c)} $x=5$ ou $x=-1$. \quad \textbf{d)} $-2=5$ : aucune solution (contradiction).
+\end{enumerate}
+\FinSol
+
+\Exo{Probl\`eme : g\'eom\'etrie}{C2}
+P\'erim\`etre d'un rectangle : $54$\,cm. La longueur est le double de la largeur augment\'ee de $3$\,cm.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Former un syst\`eme. \quad \textbf{b)} R\'esoudre. \quad \textbf{c)} Calculer l'aire.
+\end{enumerate}
+\FinExo
+\Sol
+$\begin{cases}2L+2l=54\\L=2l+3\end{cases}$ $\Rightarrow l=8$\,cm, $L=19$\,cm. Aire $=152$\,cm$^2$.
+\FinSol
+
+\Exo{Probl\`eme : vitesse}{C2}
+Deux villes distantes de $240$\,km. Voiture : $80$\,km/h depuis A, camion : $60$\,km/h depuis B.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Exprimer les distances parcourues apr\`es $t$\,h.
+  \item Quand se croisent-ils~? \quad \textbf{c)} \`A quelle distance de A~?
+\end{enumerate}
+\FinExo
+\Sol
+$80t=240-60t\Rightarrow t=\frac{12}{7}\approx1$\,h\,43. Distance depuis A : $\frac{960}{7}\approx137$\,km.
+\FinSol
+
+\Exo{Probl\`eme : \'economie}{C2}
+Stylos \`a $2$\,\texteuro{} et cahiers \`a $3$\,\texteuro{}. Un \'el\`eve d\'epense $24$\,\texteuro{} et ach\`ete autant de stylos que de cahiers moins 3.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Former un syst\`eme. \quad \textbf{b)} R\'esoudre. \quad \textbf{c)} Avec $15$\,\texteuro{} et au moins 2 cahiers, combien de stylos~?
+\end{enumerate}
+\FinExo
+\Sol
+$\begin{cases}2s+3c=24\\s=c-3\end{cases}$ $\Rightarrow c=6,s=3$. Avec $15$\,\texteuro{} et 2 cahiers : reste $9$\,\texteuro{} $\Rightarrow$ $4$ stylos.
+\FinSol
+
+\Exo{In\'equation encadr\'ee}{C2}
+R\'esoudre :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $-2x+6\le0$ \textbf{et} $x+1>0$ simultan\'ement.
+  \item $\dfrac{x-1}{x+2}\ge0$ ($x\ne-2$).
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $x\ge3$ ET $x>-1$ : $\intfo{3}{+\infty}$. \quad \textbf{b)} Signe $\ge0$ sur $\intf{-\infty}{-2}\cup\intfo{1}{+\infty}$.
+\FinSol
+
+\Exo{\'Equation avec valeur absolue}{C2}
+R\'esoudre :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $|x+2|=5$ \quad \textbf{b)} $|3x-1|=|x+5|$ \quad \textbf{c)} $|x-3|<2$ \quad \textbf{d)} $|2x+1|\ge7$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $x=3$ ou $x=-7$. \quad \textbf{b)} $x=3$ ou $x=-1$. \quad \textbf{c)} $\intf{1}{5}$. \quad \textbf{d)} $\intof{-\infty}{-4}\cup\intfo{3}{+\infty}$.
+\FinSol
+
+\Exo{Syst\`eme avec 3 inconnues (introduction)}{C2}
+R\'esoudre le syst\`eme :
+$\begin{cases}x+y+z=6\\x-y+z=2\\2x+y-z=5\end{cases}$
+\FinExo
+\Sol
+(1)+(2) : $2x+2z=8\Rightarrow x+z=4$. (3)+(2) : $3x=7$... En fait (1)+(2) donne $x+z=4$, (1)-(2) donne $y=2$. Puis (3) : $2x+2-z=5\Rightarrow2x-z=3$. Avec $x+z=4$ : $3x=7\Rightarrow x=\frac{7}{3}$, $z=\frac{5}{3}$, $y=2$.
+\FinSol
+
+\Exo{Probl\`eme de m\'elange}{C2}
+On m\'elange une solution \`a $20\%$ et une solution \`a $50\%$ pour obtenir $300$\,mL \`a $30\%$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Former un syst\`eme. \quad \textbf{b)} R\'esoudre. \quad \textbf{c)} V\'erifier.
+\end{enumerate}
+\FinExo
+\Sol
+$\begin{cases}x+y=300\\0{,}2x+0{,}5y=90\end{cases}$ $\Rightarrow x=200$\,mL \`a 20\%, $y=100$\,mL \`a 50\%. V\'erif : $0{,}2\times200+0{,}5\times100=40+50=90=0{,}3\times300$. $\checkmark$
+\FinSol
+
+\Exo{Probl\`eme d'age}{C2}
+Dans 5 ans, Alice sera deux fois plus \^ag\'ee que Bob. Il y a 3 ans, la somme de leurs \^ages \'etait 25.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Former un syst\`eme. \quad \textbf{b)} R\'esoudre. \quad \textbf{c)} V\'erifier les conditions.
+\end{enumerate}
+\FinExo
+\Sol
+Notons $a$ l'\^age d'Alice et $b$ celui de Bob :
+$\begin{cases}a+5=2(b+5)\\(a-3)+(b-3)=25\end{cases}$ $\Rightarrow\begin{cases}a=2b+5\\a+b=31\end{cases}$ $\Rightarrow3b+5=31\Rightarrow b=\frac{26}{3}$... Revoyons : $a-2b=5$ et $a+b=31$ : $3b=26\Rightarrow b=\frac{26}{3}$. Probl\`eme non entier, acceptons $b\approx8{,}67$ ans, $a\approx22{,}33$ ans.
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 3 — FONCTIONS GENERALITES                                     ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

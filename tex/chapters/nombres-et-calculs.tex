@@ -1,0 +1,319 @@
+\ChapBanner{1}{C1}{Nombres et calculs}
+\markboth{Chapitre 1 --- Nombres et calculs}{}
+\addcontentsline{toc}{section}{Chapitre 1 --- Nombres et calculs}
+
+\begin{Resume}{R\'esum\'e}{C1}{C1l}
+\begin{multicols}{2}
+\textbf{Ensembles :} $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$
+\begin{itemize}[leftmargin=12pt,topsep=1pt]
+  \item $\mathbb{N}$ : entiers naturels ($0,1,2,\ldots$)
+  \item $\mathbb{Z}$ : entiers relatifs
+  \item $\mathbb{Q}$ : rationnels (fractions $\frac{p}{q}$)
+  \item $\mathbb{R}$ : r\'eels (droite num\'erique)
+\end{itemize}
+\textbf{Puissances :}\\
+$a^n\times a^m=a^{n+m}$ \; ; \; $(a^n)^m=a^{nm}$\\
+$a^{-n}=\frac{1}{a^n}$ \; ; \; $\sqrt{a}\times\sqrt{b}=\sqrt{ab}$\\[4pt]
+\textbf{Identit\'es remarquables :}\\
+$(a+b)^2=a^2+2ab+b^2$\\
+$(a-b)^2=a^2-2ab+b^2$\\
+$(a+b)(a-b)=a^2-b^2$\\[4pt]
+\textbf{Valeur absolue :}
+\[|x|=\begin{cases}x & \text{si }x\ge0\\-x & \text{si }x<0\end{cases}\]
+\columnbreak
+\begin{center}
+\begin{tikzpicture}[scale=0.82]
+  \draw[fill=C1!6,draw=C1!40,rounded corners=12pt](-2.6,-2.0)rectangle(2.6,2.0);
+  \node[font=\bfseries\small,C1]at(0,1.72){$\mathbb{R}$};
+  \draw[fill=C1!12,draw=C1!60,rounded corners=9pt](-2.1,-1.55)rectangle(2.1,1.45);
+  \node[font=\bfseries\small,C1]at(0,1.22){$\mathbb{Q}$};
+  \draw[fill=C1!20,draw=C1!80,rounded corners=6pt](-1.55,-1.1)rectangle(1.55,0.88);
+  \node[font=\bfseries\small,C1]at(0,0.65){$\mathbb{Z}$};
+  \draw[fill=C1!32,draw=C1,rounded corners=4pt](-1.0,-0.65)rectangle(1.0,0.35);
+  \node[font=\bfseries\small,white]at(0,0.1){$\mathbb{N}$};
+  \node[font=\tiny]at(0,-0.2){$0,1,2\ldots$};
+  \node[font=\tiny]at(-0.5,-0.88){$-3,-1$};
+  \node[font=\tiny]at(0,-1.32){$\frac{1}{2},\,0{,}75$};
+  \node[font=\tiny,C1]at(1.6,-1.72){$\sqrt{2},\pi$};
+\end{tikzpicture}
+\end{center}
+\end{multicols}
+
+\medskip
+\textbf{Valeur absolue --- droite num\'erique :}
+\[|x|=x\text{ si }x\ge0\quad\text{et}\quad|x|=-x\text{ si }x<0\]
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+  \draw[-Latex,thick,C1!70](-4.2,0)--(4.5,0)node[right]{\small$\mathbb{R}$};
+  \foreach \x in{-4,-3,-2,-1,0,1,2,3,4}{
+    \draw[C1!50](\x,0.08)--(\x,-0.08);
+    \node[below,font=\tiny]at(\x,-0.1){\x};}
+  \draw[very thick,C1,<->](-2.5,0.45)--(0,0.45);
+  \node[above,font=\tiny,C1]at(-1.25,0.45){$|-a|=-(-a)=a$};
+  \draw[very thick,C1!70,<->](0,0.45)--(2.5,0.45);
+  \node[above,font=\tiny,C1!70]at(1.25,0.45){$|a|=a$};
+  \fill[C1](2.5,0)circle(2pt)node[below right,font=\tiny]{$a>0$};
+  \fill[C1!60](-2.5,0)circle(2pt)node[below left,font=\tiny]{$-a<0$};
+  \fill[C1!80](0,0)circle(2pt);
+\end{tikzpicture}
+\end{center}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{Appartenance aux ensembles}{C1}
+Classer chacun des nombres suivants dans le plus petit ensemble auquel il appartient
+parmi $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ :
+\[-5,\quad\frac{3}{7},\quad\sqrt{4},\quad\pi,\quad0,\quad\frac{-8}{2},\quad\sqrt{3},\quad2{,}5\]
+\FinExo
+\Sol
+$-5\in\mathbb{Z}$ ; $\frac{3}{7}\in\mathbb{Q}$ ; $\sqrt{4}=2\in\mathbb{N}$ ; $\pi\in\mathbb{R}\setminus\mathbb{Q}$ ;
+$0\in\mathbb{N}$ ; $\frac{-8}{2}=-4\in\mathbb{Z}$ ; $\sqrt{3}\in\mathbb{R}\setminus\mathbb{Q}$ ; $2{,}5=\frac{5}{2}\in\mathbb{Q}$.
+\FinSol
+
+\Exo{Calculs de puissances}{C1}
+Calculer et simplifier :
+\begin{multicols}{3}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $2^3\times2^4$
+  \item $\dfrac{3^7}{3^4}$
+  \item $(5^2)^3$
+  \item $4^{-2}$
+  \item $\left(\dfrac{2}{3}\right)^{-3}$
+  \item $10^3\times10^{-5}$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\begin{multicols}{3}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $2^7=128$
+  \item $3^3=27$
+  \item $5^6=15625$
+  \item $\frac{1}{16}$
+  \item $\frac{27}{8}$
+  \item $10^{-2}=0{,}01$
+\end{enumerate}
+\end{multicols}
+\FinSol
+
+\Exo{Calculs avec les racines}{C1}
+Simplifier :
+\begin{multicols}{3}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\sqrt{48}$
+  \item $\sqrt{75}-\sqrt{12}$
+  \item $\sqrt{2}\times\sqrt{8}$
+  \item $\dfrac{\sqrt{18}}{\sqrt{2}}$
+  \item $(\sqrt{5}-1)(\sqrt{5}+1)$
+  \item $\sqrt{a^4b^2}$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $4\sqrt{3}$ \quad \textbf{b)} $3\sqrt{3}$ \quad \textbf{c)} $4$ \quad \textbf{d)} $3$ \quad \textbf{e)} $4$ \quad \textbf{f)} $a^2b$
+\end{enumerate}
+\FinSol
+
+\Exo{Op\'erations sur les fractions}{C1}
+Calculer en forme irr\'eductible :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\dfrac{3}{4}+\dfrac{5}{6}$
+  \item $\dfrac{7}{9}-\dfrac{2}{3}$
+  \item $\dfrac{5}{8}\times\dfrac{4}{15}$
+  \item $\dfrac{3}{7}\div\dfrac{9}{14}$
+  \item $\dfrac{1}{2}+\dfrac{1}{3}-\dfrac{1}{6}$
+  \item $\left(\dfrac{2}{5}\right)^2-\dfrac{1}{10}$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $\frac{19}{12}$ \quad \textbf{b)} $\frac{1}{9}$ \quad \textbf{c)} $\frac{1}{6}$ \quad \textbf{d)} $\frac{2}{3}$ \quad \textbf{e)} $\frac{2}{3}$ \quad \textbf{f)} $\frac{3}{50}$
+\FinSol
+
+\Exo{Notation scientifique}{C1}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item \'Ecrire en notation scientifique : $0{,}00045$ ; $1\,234\,000$ ; $0{,}0302$.
+  \item Calculer : $(3\times10^4)\times(2{,}5\times10^{-2})$.
+  \item Calculer : $\dfrac{6\times10^8}{4\times10^3}$.
+  \item La distance Terre--Soleil est $1{,}496\times10^{11}$\,m. Exprimer en km.
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $4{,}5\times10^{-4}$ ; $1{,}234\times10^6$ ; $3{,}02\times10^{-2}$.
+  \item $7{,}5\times10^2=750$.
+  \item $1{,}5\times10^5$.
+  \item $1{,}496\times10^8$\,km.
+\end{enumerate}
+\FinSol
+
+\Exo{Valeur absolue}{C1}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Calculer $|-7|$, $|3{,}2|$, $|-\sqrt{2}|$, $|0|$.
+  \item R\'esoudre $|x|=5$.
+  \item R\'esoudre $|x-3|=4$.
+  \item R\'esoudre $|2x+1|<7$.
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $7$ ; $3{,}2$ ; $\sqrt{2}$ ; $0$.
+  \item $x=5$ ou $x=-5$.
+  \item $x=7$ ou $x=-1$.
+  \item $-4<x<3$ ; solution $\intf{-4}{3}$.
+\end{enumerate}
+\FinSol
+
+\Exo{Identit\'es remarquables}{C1}
+D\'evelopper et simplifier :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $(x+3)^2$
+  \item $(2x-5)^2$
+  \item $(x+4)(x-4)$
+  \item $(3x-1)(3x+1)$
+  \item $(x+1)^2-(x-1)^2$
+  \item $(a+b)^2+(a-b)^2$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $x^2+6x+9$ \quad \textbf{b)} $4x^2-20x+25$ \quad \textbf{c)} $x^2-16$\\
+\textbf{d)} $9x^2-1$ \quad \textbf{e)} $4x$ \quad \textbf{f)} $2a^2+2b^2$
+\FinSol
+
+\Exo{Factorisation}{C1}
+Factoriser :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $x^2-9$
+  \item $4x^2-12x+9$
+  \item $3x^2-3$
+  \item $x^2+10x+25$
+  \item $2x^2-8$
+  \item $x^3-x$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $(x-3)(x+3)$ \quad \textbf{b)} $(2x-3)^2$ \quad \textbf{c)} $3(x-1)(x+1)$\\
+\textbf{d)} $(x+5)^2$ \quad \textbf{e)} $2(x-2)(x+2)$ \quad \textbf{f)} $x(x-1)(x+1)$
+\FinSol
+
+\Exo{Intervalles}{C1}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item D\'ecrire en langage : $\intff{-2}{3}$, $\intf{0}{+\infty}$, $\intff{-1}{1}$.
+  \item \'Ecrire en intervalle : ``$x$ tel que $-3\le x<5$''.
+  \item Calculer $\intff{-2}{4}\cap\intff{1}{6}$ et $\intff{-2}{4}\cup\intff{1}{6}$.
+  \item Calculer $\intff{0}{3}\cap\intf{5}{8}$.
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $-2\le x\le3$ ; $x>0$ ; $-1\le x\le1$.
+  \item $\intof{-3}{5}$.
+  \item $\intff{1}{4}$ ; $\intff{-2}{6}$.
+  \item $\emptyset$.
+\end{enumerate}
+\FinSol
+
+\Exo{Comparaison de nombres}{C1}
+Comparer sans calculatrice :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\sqrt{5}+\sqrt{3}$ et $\sqrt{8}$
+  \item $\dfrac{3}{7}$ et $\dfrac{5}{11}$
+  \item $2^{10}$ et $10^3$
+  \item $\sqrt{2}$ et $\dfrac{3}{2}$
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $(\sqrt{5}+\sqrt{3})^2=8+2\sqrt{15}>8$ donc $\sqrt{5}+\sqrt{3}>\sqrt{8}$.
+  \item $3\times11=33<35=5\times7$ donc $\frac{3}{7}<\frac{5}{11}$.
+  \item $2^{10}=1024>1000=10^3$.
+  \item $2<\frac{9}{4}$ donc $\sqrt{2}<\frac{3}{2}$.
+\end{enumerate}
+\FinSol
+
+\Exo{D\'eveloppement et r\'eduction}{C1}
+D\'evelopper, r\'eduire et ordonner :
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $(2x+3)(x-4)$
+  \item $(x-1)(x^2+x+1)$
+  \item $(x+2)^2-(x-2)^2$
+  \item $3(x-1)^2-2(x+1)(x-1)$
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $2x^2-5x-12$ \quad \textbf{b)} $x^3-1$ \quad \textbf{c)} $8x$ \quad \textbf{d)} $x^2-6x+5$
+\FinSol
+
+\Exo{Calcul litt\'eral}{C1}
+Simplifier (variables strictement positives) :
+\begin{multicols}{2}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\dfrac{6x^3y^2}{3xy^5}$
+  \item $(2x^2)^3$
+  \item $\sqrt{9x^2}$
+  \item $\dfrac{(3a^2)^2}{6a^3}$
+  \item $\left(\dfrac{x^3}{y^2}\right)^{-1}$
+  \item $\dfrac{\sqrt{x^3}}{\sqrt{x}}$
+\end{enumerate}
+\end{multicols}
+\FinExo
+\Sol
+\textbf{a)} $\frac{2x^2}{y^3}$ \quad \textbf{b)} $8x^6$ \quad \textbf{c)} $3x$ \quad \textbf{d)} $\frac{3a}{2}$ \quad \textbf{e)} $\frac{y^2}{x^3}$ \quad \textbf{f)} $x$
+\FinSol
+
+\Exo{Encadrements}{C1}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Encadrer $\sqrt{30}$ entre deux entiers cons\'ecutifs.
+  \item Encadrer $\sqrt{50}$ entre deux entiers cons\'ecutifs.
+  \item Montrer que $\sqrt{2}+\sqrt{3}<\sqrt{10}$.
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $5<\sqrt{30}<6$ (car $25<30<36$).
+  \item $7<\sqrt{50}<8$ (car $49<50<64$).
+  \item $(\sqrt{2}+\sqrt{3})^2=5+2\sqrt{6}$. Comme $\sqrt{6}<2{,}45$, on a $({\cdot})^2<5+4{,}9=9{,}9<10$. Donc $\sqrt{2}+\sqrt{3}<\sqrt{10}$.
+\end{enumerate}
+\FinSol
+
+\Exo{Probl\`eme num\'erique}{C1}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Un nombre divis\'e par $2$, augment\'e de $3$ donne $7$. Quel est ce nombre~?
+  \item Montrer que le carr\'e de tout entier impair est impair.
+  \item Montrer que la somme de trois entiers cons\'ecutifs est divisible par 3.
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\frac{x}{2}+3=7\Rightarrow x=8$.
+  \item $(2k+1)^2=4k^2+4k+1=2(2k^2+2k)+1$ : impair. $\checkmark$
+  \item $n+(n+1)+(n+2)=3n+3=3(n+1)$ : divisible par 3. $\checkmark$
+\end{enumerate}
+\FinSol
+
+\Exo{Probl\`eme : notation scientifique}{C1}
+Un atome d'hydrog\`ene a un rayon de $5{,}3\times10^{-11}$\,m. Un virus a un rayon de $1{,}5\times10^{-7}$\,m.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Combien de fois le virus est-il plus grand que l'atome~?
+  \item Si on aligne $10^6$ atomes, quelle longueur obtient-on (en mm)~?
+  \item Exprimer le rayon du virus en nm ($1$\,nm$=10^{-9}$\,m).
+\end{enumerate}
+\FinExo
+\Sol
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $\frac{1{,}5\times10^{-7}}{5{,}3\times10^{-11}}\approx2{,}83\times10^3$ fois.
+  \item $10^6\times5{,}3\times10^{-11}=5{,}3\times10^{-5}$\,m $=5{,}3\times10^{-2}$\,mm.
+  \item $150$\,nm.
+\end{enumerate}
+\FinSol
+
+%% ╔══════════════════════════════════════════════════════════════════════════╗
+%% ║  CHAPITRE 2 — EQUATIONS ET INEQUATIONS                                  ║
+%% ╚══════════════════════════════════════════════════════════════════════════╝

@@ -1,0 +1,176 @@
+\ChapBanner{11}{C11}{G\'eom\'etrie plane : Thal\`es et Pythagore}
+\markboth{Chapitre 11 --- Thales et Pythagore}{}
+\addcontentsline{toc}{section}{Chapitre 11 --- Thales et Pythagore}
+
+\begin{Resume}{R\'esum\'e}{C11}{C11l}
+\begin{multicols}{2}
+\textbf{Th\'eor\`eme de Pythagore :}\\
+Triangle rectangle en $A$ :
+\[BC^2=AB^2+AC^2\]
+R\'eciproque : si $BC^2=AB^2+AC^2$ alors rectangle en $A$.
+
+\medskip
+\textbf{Th\'eor\`eme de Thal\`es :}\\
+$(DE)\parallel(BC)$ dans $\triangle ABC$ :
+\[\frac{AD}{AB}=\frac{AE}{AC}=\frac{DE}{BC}\]
+R\'eciproque : $\frac{AD}{AB}=\frac{AE}{AC}\Rightarrow(DE)\parallel(BC)$
+
+\columnbreak
+
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  %% Pythagore : rectangle en A
+  \draw[C11,very thick](0,0)--(4,0)--(4,3)--cycle;
+  \draw[C11!60](4,0)rectangle+(-0.3,0.3);
+  \node[C11,font=\small\bfseries,below left]at(0,0){$B$};
+  \node[C11,font=\small\bfseries,below right]at(4,0){$A$};
+  \node[C11,font=\small\bfseries,above right]at(4,3){$C$};
+  \node[C11,font=\small,above left]at(2,1.5){$a=BC$};
+  \node[C11,font=\small,right]at(4,1.5){$b=AC$};
+  \node[C11,font=\small,below]at(2,0){$c=AB$};
+  \node[C11,font=\small\bfseries,below]at(2,-0.55){Rectangle en $A$ : $a^2=b^2+c^2$};
+
+  %% Thales : D sur AB, E sur AC, DE // BC
+  \draw[C11,very thick](0,-1.5)--(3,-3.5)--(1.5,-3.5)--cycle;
+  %% D=(1.5,-2.5) sur AB et E=(0.75,-2.5) sur AC
+  \draw[C11!70,very thick](1.5,-2.5)--(0.75,-2.5);
+  \node[C11,font=\small\bfseries,above]at(0,-1.5){$A$};
+  \node[C11,font=\small\bfseries,below left]at(3,-3.5){$B$};
+  \node[C11,font=\small\bfseries,below right]at(1.5,-3.5){$C$};
+  \node[C11!70,font=\small,above left]at(1.5,-2.5){$D$};
+  \node[C11!70,font=\small,above right]at(0.75,-2.5){$E$};
+  \draw[C11!30,dashed](0,-1.5)--(3,-3.5);
+  \draw[C11!30,dashed](0,-1.5)--(1.5,-3.5);
+  \node[C11!60,font=\tiny,above]at(1.125,-2.45){$(DE)\parallel(BC)$};
+\end{tikzpicture}
+\end{center}
+
+{\small\textit{Pythagore (haut) et Thal\`es (bas)}}
+\end{multicols}
+\end{Resume}
+
+\subsection*{Exercices}
+
+\Exo{Pythagore : c\^ot\'e manquant}{C11}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Rect. en $A$ : $AB=6$, $AC=8$. \quad \textbf{b)} Rect. en $B$ : $AB=5$, $BC=12$. \quad \textbf{c)} Rect. en $C$ : $AC=3$, $BC=4$. \quad \textbf{d)} Rect. en $A$ : $AB=\sqrt{7}$, $AC=3$.
+\end{enumerate}
+\FinExo
+\Sol
+$BC=10;AC=13;AB=5;BC=4$.
+\FinSol
+
+\Exo{R\'eciproque de Pythagore}{C11}
+Rectangle ou pas~? \textbf{a)} $9,12,15$ \quad \textbf{b)} $5,7,9$ \quad \textbf{c)} $\sqrt{2},\sqrt{3},\sqrt{5}$ \quad \textbf{d)} $1{,}5,2,2{,}5$
+\FinExo
+\Sol
+\textbf{a)} Oui. \quad \textbf{b)} Non. \quad \textbf{c)} Oui. \quad \textbf{d)} Oui.
+\FinSol
+
+\Exo{Th\'eor\`eme de Thal\`es}{C11}
+$(DE)\parallel(BC)$, $D\in[AB]$, $E\in[AC]$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $AD=4,AB=10,AE=3$. Calculer $AC$ et $DE$ si $BC=8$. \quad \textbf{b)} $AD=6,DB=4,AE=9$. Calculer $EC$. \quad \textbf{c)} $AD=3,AB=9,DE=4$. Calculer $BC$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $AC=7{,}5$, $DE=3{,}2$. \quad \textbf{b)} $EC=6$. \quad \textbf{c)} $BC=12$.
+\FinSol
+
+\Exo{R\'eciproque de Thal\`es}{C11}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $AD=3,AB=9,AE=2,AC=6$. $(DE)\parallel(BC)$~? \quad \textbf{b)} $AD=5,DB=3,AE=10,EC=6$. \quad \textbf{c)} $AD=4,AB=6,AE=5,AC=7$.
+\end{enumerate}
+\FinExo
+\Sol
+\textbf{a)} $\frac{1}{3}=\frac{1}{3}$ : oui. \quad \textbf{b)} $\frac{5}{8}=\frac{5}{8}$ : oui. \quad \textbf{c)} $\frac{2}{3}\ne\frac{5}{7}$ : non.
+\FinSol
+
+\Exo{Probl\`eme : ombre et hauteur}{C11}
+Arbre : ombre $8$\,m. Poteau $2$\,m : ombre $1{,}6$\,m.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Justifier l'application de Thal\`es. \quad \textbf{b)} Hauteur de l'arbre. \quad \textbf{c)} Si ombre $12$\,m~?
+\end{enumerate}
+\FinExo
+\Sol
+Rayons parall\`eles $\Rightarrow$ Thal\`es. $h=10$\,m. $h=15$\,m.
+\FinSol
+
+\Exo{Triangles semblables}{C11}
+$\triangle ABC\sim\triangle A'B'C'$, rapport $k=\frac{3}{2}$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $AB=6$, $A'B'$~? \quad \textbf{b)} $BC=8$, $B'C'$~? \quad \textbf{c)} Aire $=12$\,cm$^2$, aire du grand~?
+\end{enumerate}
+\FinExo
+\Sol
+$A'B'=9$. $B'C'=12$. Aire $=27$\,cm$^2$ ($\times k^2=\frac{9}{4}$).
+\FinSol
+
+\Exo{Pythagore en coordonn\'ees}{C11}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $A(0,0),B(3,4),C(4,-3)$ : rectangle~? \quad \textbf{b)} Carr\'e de diagonale $10$ : c\^ot\'e~? \quad \textbf{c)} Rectangle $5\times12$ : diagonale~?
+\end{enumerate}
+\FinExo
+\Sol
+Rectangle en $A$ ($AB=AC=5$, $BC=5\sqrt{2}$, $AB^2+AC^2=BC^2$). $c=5\sqrt{2}$. Diag $=13$.
+\FinSol
+
+\Exo{Carte et \'echelle}{C11}
+Carte au $\frac{1}{25000}$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $4$\,cm sur la carte : distance r\'eelle~? \quad \textbf{b)} Route de $7$\,cm~? \quad \textbf{c)} $15$\,km sur la carte~?
+\end{enumerate}
+\FinExo
+\Sol
+$1$\,km. $1{,}75$\,km. $60$\,cm.
+\FinSol
+
+\Exo{Aire et Pythagore}{C11}
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Triangle \'equilat\'eral de c\^ot\'e $6$ : hauteur et aire. \quad \textbf{b)} Losange diagonales $10$ et $24$ : c\^ot\'e et aire.
+\end{enumerate}
+\FinExo
+\Sol
+$h=3\sqrt{3}$, Aire$=9\sqrt{3}$. C\^ot\'e$=13$, Aire$=120$\,cm$^2$.
+\FinSol
+
+\Exo{Probl\`eme : \'echafaudage}{C11}
+Triangle rectangle : hauteur $4$\,m, base $3$\,m.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Longueur de l'\'echelle. \quad \textbf{b)} Si hauteur $8$\,m~? \quad \textbf{c)} Hauteur pour \'echelle de $10$\,m~?
+\end{enumerate}
+\FinExo
+\Sol
+$5$\,m. $\sqrt{73}\approx8{,}54$\,m. $\sqrt{91}\approx9{,}54$\,m.
+\FinSol
+
+\Exo{Configuration de Thal\`es}{C11}
+Triangle $OAB$, $(MN)\parallel(AB)$, $M\in[OA]$, $N\in[OB]$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $OM=4,OA=10,OB=15$. Calculer $ON$ et $MN$ ($AB=12$). \quad \textbf{b)} Si $\frac{OM}{OA}=\frac{3}{5}$, $MN$ en fonction de $AB$. \quad \textbf{c)} Si $MN=\frac{2}{3}AB$, rapport $\frac{OM}{OA}$.
+\end{enumerate}
+\FinExo
+\Sol
+$ON=6$, $MN=4{,}8$. $MN=\frac{3}{5}AB$. $\frac{OM}{OA}=\frac{2}{3}$.
+\FinSol
+
+\Exo{Randonnee}{C11}
+$O(0,0)$, $A$ apr\`es $5$\,km Est, $B$ apr\`es $12$\,km Nord.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item $OB$ \`a vol d'oiseau. \quad \textbf{b)} Distance totale $OAB$. \quad \textbf{c)} Retour $BO$. \quad \textbf{d)} Qui est plus court~?
+\end{enumerate}
+\FinExo
+\Sol
+$OB=13$\,km. $OAB=5+12+13=30$\,km. Retour direct $=13$\,km. Retour plus court.
+\FinSol
+
+\Exo{Synth\`ese}{C11}
+$\triangle ABC$, $H$ pied de hauteur de $C$ sur $AB$. $AB=13$, $AH=5$, $HC=12$.
+\begin{enumerate}[label=\textbf{\alph*)}]
+  \item Calculer $AC$, $BC$, $HB$. \quad \textbf{b)} Rectangle~? \quad \textbf{c)} Aire de deux mani\`eres.
+\end{enumerate}
+\FinExo
+\Sol
+$AC=13$, $HB=8$, $BC=\sqrt{208}=4\sqrt{13}$. $ABC^2+BC^2\ne AB^2$ : pas rectangle. Aire$=\frac{13\times12}{2}=78$\,cm$^2$.
+\FinSol
+
